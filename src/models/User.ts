@@ -1,4 +1,4 @@
-import { DataTypes, InferAttributes, InferCreationAttributes, Model, Optional } from 'sequelize';
+import { DataTypes, InferAttributes, Model, Optional } from 'sequelize';
 import sequelize from '../db/sequelize';
 
 interface UserAttributes extends InferAttributes<User> {}
